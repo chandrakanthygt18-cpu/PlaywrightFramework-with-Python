@@ -11,7 +11,7 @@ class TestCalculatorV1(unittest.TestCase):
     def test_add_2_negative_numbers(self):
         obj2=CalculatorV11(-100,-200)
         result=obj2.cal_add()
-        print('Negative NUmber Result:',result)
+        print('Negative NUmbers Result:',result)
         self.assertEqual(result,-300)
 
 
